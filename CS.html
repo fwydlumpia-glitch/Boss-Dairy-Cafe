@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Boss Diary Cafe</title>
+  <title>Boss Dairy Cafe</title>
 
   <link rel="stylesheet" href="CS.css">
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
@@ -13,7 +13,7 @@
 
     <header>
       <div class="logo">
-        ☕ Boss Diary Café
+        ☕ Boss Dairy Café
        </div>
     </header>
 
@@ -24,54 +24,131 @@
       </div>
     </section>
 
-    <section class="gallery">
+    <section class="gallery-section" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <p class="eyebrow">More than just coffee</p>
+        <h2 id="experience-title">A place to sip, play, and connect</h2>
+      </div>
+
+      <div class="gallery">
       <article class="gallery-item">
-      <div class="gallery-card" onclick="toggleCard(this)">
+      <button type="button" class="gallery-card" onclick="toggleCard(this)" aria-expanded="false">
         <img src="BDC-Gallery/received_1027748266906981.jpeg" alt="Iced Coffees">
         <div class="overlay">
-          <strong>|Cool down with our refreshing iced coffees.</strong>
+          <strong>Cool down with our refreshing iced coffees.</strong>
         </div>
-      </div>
+      </button>
           <div class="gallery-content">
               <p><b>Enjoy a refreshing iced coffee on a hot day.</b></p>
           </div>
       </article>
 
     <article class="gallery-item">
-    <div class="gallery-card" onclick="toggleCard(this)">
+    <button type="button" class="gallery-card" onclick="toggleCard(this)" aria-expanded="false">
         <img src="BDC-Gallery/Idk.jpeg" alt="Play Games While Drinking Coffee">
         <div class="overlay">
-          <strong>|Play. Sip. Repeat.</strong>
+          <strong>Play. Sip. Repeat.</strong>
         </div>
-    </div>
+    </button>
         <div class="gallery-content">
           <p><b>Play your favorite games while enjoying your coffee.</b></p>
         </div>
       </article>
 
     <article class="gallery-item">
-    <div class="gallery-card" onclick="toggleCard(this)">
+    <button type="button" class="gallery-card" onclick="toggleCard(this)" aria-expanded="false">
         <img src="BDC-Gallery/RDK.jpeg" alt="Take A Sip Together">
         <div class="overlay">
-          <strong>|Coffee tastes better with friends.</strong>
+          <strong>Coffee tastes better with friends.</strong>
         </div>
-    </div>
+    </button>
         <div class="gallery-content">
           <p><b>Share great coffee and great moments with your friends.</b></p>
         </div>
     </article>
 
     <article class="gallery-item">
-      <div class="gallery-card" onclick="toggleCard(this)">
-        <img src="BDC-Gallery/Rnm.jpg" alt="">
+      <button type="button" class="gallery-card" onclick="toggleCard(this)" aria-expanded="false">
+        <img src="BDC-Gallery/Rnm.jpg" alt="Relaxing Cafe Ambience">
         <div class="overlay">
-          <strong>|Relax, unwind, and make yourself at home.</strong>
+          <strong>Relax, unwind, and make yourself at home.</strong>
         </div>
-      </div>
+      </button>
           <div class="gallery-content">
               <p><b>Sit back, relax, and enjoy your time while you wait.</b></p>
           </div>
       </article>
+
+       <article class="gallery-item">
+      <button type="button" class="gallery-card" onclick="toggleCard(this)" aria-expanded="false">
+        <img src="BDC-Gallery/coffee aftr wrk.jpg" alt="Relaxing after work">
+        <div class="overlay">
+          <strong>Relax and refresh after work.</strong>
+        </div>
+      </button>
+          <div class="gallery-content">
+              <p><b>Enjoy your time and relax after work.</b></p>
+          </div>
+      </article>
+
+      </div>
+  </section>
+
+  <section class="gallery-collection" aria-labelledby="gallery-title">
+    <div class="section-heading">
+      <p class="eyebrow">From our cafe</p>
+      <h2 id="gallery-title">The Boss Dairy Gallery</h2>
+    </div>
+
+    <div class="gallery-grid">
+      <article class="gallery-item gallery-featured">
+        <figure class="collection-card">
+          <img src="BDC-Gallery/idkfoods.jpg" alt="A selection of cafe foods" loading="lazy">
+        </figure>
+      </article>
+
+      <article class="gallery-item">
+        <figure class="collection-card">
+          <img src="BDC-Gallery/oods.jpg" alt="Freshly prepared cafe dishes" loading="lazy">
+        </figure>
+      </article>
+
+      <article class="gallery-item">
+        <figure class="collection-card">
+          <img src="BDC-Gallery/Family.jpg" alt="Friends and family enjoying the cafe" loading="lazy">
+        </figure>
+      </article>
+
+      <article class="gallery-item">
+        <figure class="collection-card">
+          <img src="BDC-Gallery/FB_IMG_1798013741121.jpg" alt="A favorite moment at Boss Diary Cafe" loading="lazy">
+        </figure>
+      </article>
+
+      <article class="gallery-item">
+        <figure class="collection-card">
+          <img src="BDC-Gallery/FB_IMG_1798420311212.jpg" alt="Burgers and Nachos" loading="lazy">
+        </figure>
+      </article>
+
+      <article class="gallery-item">
+        <figure class="collection-card">
+          <img src="BDC-Gallery/Sayto.jpg" alt="BDC" loading="lazy">
+        </figure>
+      </article>
+
+      <article class="gallery-item">
+        <figure class="collection-card">
+          <img src="BDC-Gallery/sel.jpg" alt="Selfie" loading="lazy">
+        </figure>
+      </article>
+
+      <article class="gallery-item">
+        <figure class="collection-card">
+          <img src="BDC-Gallery/shawarma.jpg" alt="Shawarma" loading="lazy">
+        </figure>
+      </article>
+    </div>
   </section>
 
 <section class="about" id="about">
@@ -90,11 +167,12 @@
   <a href="https://www.tiktok.com/@boss.diary.cafe?_r=1&_t=ZS-98iLVTri0Ib" class="button"><img src="BDC-Gallery/TT.jpg"></a>
   <a href="https://www.instagram.com/bossdiary_cafe?igsh=a3drZmFheWhwYnU3" class="button"><img src="BDC-Gallery/IG.jpg"></a>
   </div>
-  <h3>Boss Diary Cafe</h3>
+  <h3>Boss Dairy Cafe</h3>
   <p>Open Daily | 7:00 AM - 10:00 PM</p>
   <p>Contact Info:09537862321</p>
-  <p>&copy; Boss Diary Cafe. All Rights Reserved.</p>
+  <p>&copy; Boss Dairy Cafe. All Rights Reserved.</p>
 </footer>
 
+<script src="CS.js"></script>
 </body>
 </html>
